@@ -1,0 +1,19 @@
+{
+  "total_count": 7,
+  "incomplete_results": false,
+  "items": [
+    {
+      "sha": "deadbeef",
+      "html_url": "https://github.com/encode/httpx/commit/deadbeef",
+      "commit": {
+        "message": "Fix timeout handling\n\nLonger body."
+      },
+      "author": {
+        "login": "tomchristie"
+      },
+      "repository": {
+        "full_name": "encode/httpx"
+      }
+    }
+  ]
+}

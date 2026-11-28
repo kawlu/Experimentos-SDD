@@ -1,0 +1,32 @@
+{
+  "title": "GitWrapper Search",
+  "subtitle": "Search public GitHub resources",
+  "search": "Search",
+  "clear": "Clear",
+  "termPlaceholder": "Enter a term...",
+  "loading": "Searching...",
+  "empty": "No results found.",
+  "total": "results",
+  "page": "Page",
+  "previous": "Previous",
+  "next": "Next",
+  "language": "Language",
+  "theme": "Theme",
+  "categories": {
+    "repositories": "Repositories", "code": "Code", "commits": "Commits",
+    "issues_pull_requests": "Issues and Pull Requests", "labels": "Labels",
+    "topics": "Topics", "users": "Users"
+  },
+  "errors": {
+    "validation": "Enter a valid search term.",
+    "invalid_syntax": "The search syntax is invalid.",
+    "authentication_required": "Authentication is required.",
+    "invalid_credentials": "The configured credentials are invalid.",
+    "permission_denied": "You do not have permission for this request.",
+    "rate_limit": "Request limit reached. Wait before trying again.",
+    "timeout": "The request timed out.",
+    "communication": "Could not communicate with the GitHub service.",
+    "service_unavailable": "The GitHub service is temporarily unavailable.",
+    "invalid_response": "The GitHub service returned an incompatible response."
+  }
+}

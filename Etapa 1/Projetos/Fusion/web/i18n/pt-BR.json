@@ -1,0 +1,32 @@
+{
+  "title": "GitWrapper Search",
+  "subtitle": "Pesquise recursos públicos da GitHub",
+  "search": "Pesquisar",
+  "clear": "Limpar",
+  "termPlaceholder": "Digite um termo...",
+  "loading": "Pesquisando...",
+  "empty": "Nenhum resultado encontrado.",
+  "total": "resultados",
+  "page": "Página",
+  "previous": "Anterior",
+  "next": "Próxima",
+  "language": "Idioma",
+  "theme": "Tema",
+  "categories": {
+    "repositories": "Repositórios", "code": "Código", "commits": "Commits",
+    "issues_pull_requests": "Issues e Pull Requests", "labels": "Labels",
+    "topics": "Tópicos", "users": "Usuários"
+  },
+  "errors": {
+    "validation": "Informe um termo de pesquisa válido.",
+    "invalid_syntax": "A sintaxe da pesquisa é inválida.",
+    "authentication_required": "É necessário autenticar a consulta.",
+    "invalid_credentials": "As credenciais configuradas são inválidas.",
+    "permission_denied": "Você não tem permissão para realizar esta consulta.",
+    "rate_limit": "Limite de requisições atingido. Aguarde antes de tentar novamente.",
+    "timeout": "A consulta excedeu o tempo limite.",
+    "communication": "Não foi possível comunicar com o serviço GitHub.",
+    "service_unavailable": "O serviço GitHub está temporariamente indisponível.",
+    "invalid_response": "O serviço GitHub retornou uma resposta incompatível."
+  }
+}

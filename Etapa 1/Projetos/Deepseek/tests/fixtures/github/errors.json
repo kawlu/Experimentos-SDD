@@ -1,0 +1,39 @@
+{
+  "unauthorized_no_credentials": {
+    "message": "Requires authentication"
+  },
+  "unauthorized_invalid_credentials": {
+    "message": "Bad credentials"
+  },
+  "forbidden_rate_limit": {
+    "message": "API rate limit exceeded for 1.2.3.4."
+  },
+  "forbidden_no_rate_limit": {
+    "message": "Resource not accessible by integration"
+  },
+  "not_found": {
+    "message": "Not Found"
+  },
+  "unprocessable_syntax": {
+    "message": "Validation Failed",
+    "errors": [
+      {
+        "message": "Invalid search syntax"
+      }
+    ]
+  },
+  "unprocessable_generic": {
+    "message": "Validation Failed",
+    "errors": [
+      {
+        "message": "page is too large"
+      }
+    ]
+  },
+  "too_many_requests": {
+    "message": "You have exceeded a secondary rate limit."
+  },
+  "server_error": {
+    "message": "Server Error"
+  }
+}

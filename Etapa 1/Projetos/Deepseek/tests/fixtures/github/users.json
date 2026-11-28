@@ -1,0 +1,20 @@
+{
+  "total_count": 2,
+  "incomplete_results": false,
+  "items": [
+    {
+      "id": 1,
+      "login": "octocat",
+      "html_url": "https://github.com/octocat",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1?v=4",
+      "type": "User"
+    },
+    {
+      "id": 2,
+      "login": "github",
+      "html_url": "https://github.com/github",
+      "avatar_url": null,
+      "type": "Organization"
+    }
+  ]
+}

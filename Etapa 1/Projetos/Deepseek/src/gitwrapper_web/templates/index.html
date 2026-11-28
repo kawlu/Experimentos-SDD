@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="app.title">GitWrapper</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/tokens.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/app.css') }}">
+</head>
+<body>
+  <header class="navbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">◆</span>
+      <span data-i18n="app.title">GitWrapper</span>
+    </div>
+    <div class="controls">
+      <select id="language" class="control" data-i18n-aria-label="nav.language" aria-label="Idioma">
+        <option value="pt-BR">pt-BR</option>
+        <option value="en-US">en-US</option>
+      </select>
+      <button id="theme-toggle" type="button" class="control icon-button"
+              data-i18n-aria-label="nav.theme.toLight" data-i18n-title="nav.theme.toLight"
+              aria-label="Alternar tema" title="Alternar tema">☀</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 data-i18n="app.title">GitWrapper</h1>
+      <p class="subtitle" data-i18n="app.subtitle">Pesquise repositórios, código, issues e mais no GitHub.</p>
+    </section>
+
+    <form id="search-form" class="search-form" novalidate>
+      <div class="field">
+        <label for="term" data-i18n="form.term.label">Termo de pesquisa</label>
+        <input id="term" name="q" type="text" autocomplete="off" required
+               data-i18n-placeholder="form.term.placeholder" placeholder="Ex.: httpx">
+      </div>
+      <div class="field">
+        <label for="resource" data-i18n="form.resource.label">Tipo de recurso</label>
+        <select id="resource" name="type">
+          <option value="repositories" data-i18n="resource.repositories" selected>Repositórios</option>
+          <option value="code" data-i18n="resource.code">Código</option>
+          <option value="commits" data-i18n="resource.commits">Commits</option>
+          <option value="issues" data-i18n="resource.issues">Issues</option>
+          <option value="pull_requests" data-i18n="resource.pull_requests">Pull requests</option>
+          <option value="labels" data-i18n="resource.labels">Labels</option>
+          <option value="topics" data-i18n="resource.topics">Tópicos</option>
+          <option value="users" data-i18n="resource.users">Usuários</option>
+        </select>
+      </div>
+      <button id="search-button" type="submit" class="primary" data-i18n="form.submit">Pesquisar</button>
+    </form>
+
+    <p id="form-error" class="form-error" role="alert" hidden data-i18n="form.term.required">
+      Informe um termo de pesquisa.
+    </p>
+
+    <section id="results" class="results" aria-live="polite" hidden>
+      <header class="results-header">
+        <span id="results-total"></span>
+        <button id="clear-results" type="button" class="icon-button danger"
+                data-i18n-aria-label="results.clear" data-i18n-title="results.clear"
+                aria-label="Limpar resultados" title="Limpar resultados">✕</button>
+      </header>
+      <hr class="divider">
+      <p id="partial-warning" class="partial-warning" hidden data-i18n="results.partial">
+        Resultados parciais.
+      </p>
+      <p id="loading-indicator" class="loading" hidden data-i18n="loading.searching">Pesquisando…</p>
+      <p id="error-message" class="error-message" role="alert" hidden></p>
+      <ul id="results-list" class="results-list"></ul>
+      <nav class="pagination" id="pagination" hidden>
+        <button id="prev-page" type="button" class="control" data-i18n="pagination.prev">Anterior</button>
+        <span id="page-indicator"></span>
+        <button id="next-page" type="button" class="control" data-i18n="pagination.next">Próxima</button>
+      </nav>
+    </section>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/i18n.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/theme.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/state.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/api.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/render.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

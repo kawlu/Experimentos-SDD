@@ -1,0 +1,17 @@
+{
+	"name": "DeepSeek",
+	"vendor": "customendpoint",
+	"apiKey": "${input:chat.lm.secret.47df19f4}",
+	"apiType": "chat-completions",
+	"models": [
+		{
+			"id": "deepseek-chat",
+			"name": "DeepSeek Chat",
+			"url": "https://api.deepseek.com/v1/chat/completions",
+			"toolCalling": true,
+			"vision": false,
+			"maxInputTokens": 128000,
+			"maxOutputTokens": 16000
+		}
+	]
+}

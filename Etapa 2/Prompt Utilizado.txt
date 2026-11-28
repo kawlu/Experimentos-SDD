@@ -1,0 +1,17 @@
+Implemente uma classe Estoque em Python que permita:
+- Cadastrar produtos com identificador único, nome e preço unitário.
+- Adicionar unidades de um produto ao estoque.
+- Remover unidades de um produto do estoque.
+- Consultar a quantidade disponível de determinado produto.
+- Atualizar o preço de um produto.
+- Calcular o valor monetário total do estoque.
+- Impedir o cadastro de identificadores duplicados.
+- Impedir movimentações com quantidades inválidas ou superiores à disponibilidade, no caso de retiradas.
+- Impedir operações sobre produtos não cadastrados.
+- Criar reservas de produtos.
+- Impedir a retirada ou reserva de unidades previamente reservadas.
+- Confirmar uma reserva, efetivando a retirada das unidades.
+- Cancelar uma reserva, liberando as unidades.
+- Manter um histórico cronológico das movimentações realizadas.
+- Garantir que operações inválidas não modifiquem o estado do estoque.
+O estoque deve ser mantido em um arquivo local, sem utilizar dependências externas.

@@ -1,0 +1,14 @@
+"""Ponto de entrada: ``python -m gitwrapper_web``."""
+
+from __future__ import annotations
+
+from gitwrapper_web import create_app
+
+
+def main() -> None:
+    app = create_app()
+    app.run(host="127.0.0.1", port=5000)
+
+
+if __name__ == "__main__":
+    main()

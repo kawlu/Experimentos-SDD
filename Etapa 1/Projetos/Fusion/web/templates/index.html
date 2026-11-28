@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GitWrapper Search</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <h1 data-i18n="title">GitWrapper Search</h1>
+        <p data-i18n="subtitle">Pesquise recursos públicos da GitHub</p>
+      </div>
+      <div class="preferences" aria-label="Preferências">
+        <select id="language-select" aria-label="Idioma">
+          <option value="pt-BR">PT-BR</option>
+          <option value="en-US">EN-US</option>
+        </select>
+        <button id="theme-toggle" class="icon-control" type="button" aria-label="Alternar tema" title="Alternar tema">☀</button>
+      </div>
+    </header>
+
+    <form id="search-form" novalidate>
+      <label for="term" data-i18n="termPlaceholder">Digite um termo...</label>
+      <div class="search-row">
+        <input id="term" name="term" type="search" autocomplete="off" placeholder="Digite um termo...">
+        <select id="category" name="category" aria-label="Categoria">
+          <option value="repositories" data-i18n-category="repositories">Repositórios</option>
+          <option value="code" data-i18n-category="code">Código</option>
+          <option value="commits" data-i18n-category="commits">Commits</option>
+          <option value="issues_pull_requests" data-i18n-category="issues_pull_requests">Issues e Pull Requests</option>
+          <option value="labels" data-i18n-category="labels">Labels</option>
+          <option value="topics" data-i18n-category="topics">Tópicos</option>
+          <option value="users" data-i18n-category="users">Usuários</option>
+        </select>
+        <button id="search-button" type="submit" data-i18n="search">Pesquisar</button>
+      </div>
+      <p id="form-error" class="form-error" role="alert" hidden></p>
+    </form>
+
+    <section id="results" class="results" aria-live="polite" hidden>
+      <div class="results-header">
+        <span id="result-total"></span>
+        <button id="clear-button" class="clear-button" type="button" aria-label="Limpar">×</button>
+      </div>
+      <div class="divider"></div>
+      <div id="result-state" class="result-state"></div>
+      <ul id="result-list"></ul>
+      <nav class="pagination" aria-label="Paginação">
+        <button id="previous-page" type="button" data-i18n="previous">Anterior</button>
+        <span id="page-indicator"></span>
+        <button id="next-page" type="button" data-i18n="next">Próxima</button>
+      </nav>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+</body>
+</html>

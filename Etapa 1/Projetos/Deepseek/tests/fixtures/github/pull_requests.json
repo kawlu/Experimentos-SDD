@@ -1,0 +1,21 @@
+{
+  "total_count": 1,
+  "incomplete_results": false,
+  "items": [
+    {
+      "number": 11,
+      "title": "Add feature",
+      "state": "closed",
+      "html_url": "https://github.com/encode/httpx/pull/11",
+      "repository_url": "https://api.github.com/repos/encode/httpx",
+      "pull_request": {
+        "url": "https://api.github.com/repos/encode/httpx/pulls/11"
+      },
+      "labels": [
+        {
+          "name": "enhancement"
+        }
+      ]
+    }
+  ]
+}

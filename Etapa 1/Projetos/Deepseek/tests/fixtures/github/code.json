@@ -1,0 +1,15 @@
+{
+  "total_count": 42,
+  "incomplete_results": false,
+  "items": [
+    {
+      "name": "client.py",
+      "path": "httpx/_client.py",
+      "sha": "abc123",
+      "html_url": "https://github.com/encode/httpx/blob/master/httpx/_client.py",
+      "repository": {
+        "full_name": "encode/httpx"
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "total_count": 1234,
+  "incomplete_results": false,
+  "items": [
+    {
+      "id": 123456,
+      "full_name": "encode/httpx",
+      "html_url": "https://github.com/encode/httpx",
+      "description": "A next generation HTTP client for Python.",
+      "stargazers_count": 13000,
+      "forks_count": 900,
+      "language": "Python",
+      "updated_at": "2026-11-01T10:00:00Z"
+    },
+    {
+      "id": 654321,
+      "full_name": "psf/requests",
+      "html_url": "https://github.com/psf/requests",
+      "description": null,
+      "stargazers_count": 52000,
+      "forks_count": 9300,
+      "language": "Python",
+      "updated_at": null
+    }
+  ]
+}
